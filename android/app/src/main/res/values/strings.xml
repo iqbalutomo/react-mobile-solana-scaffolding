@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">React Mobile Solana Scaffolding</string>
+    <string name="title_activity_main">React Mobile Solana Scaffolding</string>
+    <string name="package_name">com.example.reactmobilesolana</string>
+    <string name="custom_url_scheme">com.example.reactmobilesolana</string>
+</resources>
